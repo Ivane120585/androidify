@@ -4,3 +4,28 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+  - package-ecosystem: "cargo"
+    directory: "/watchface/pack-java"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "gradle"
+    directories:
+      - "//"
+      - "/app"
+      - "/benchmark"
+      - "/core/network"
+      - "/core/testing"
+      - "/core/theme"
+      - "/core/util"
+      - "/core/xr"
+      - "/data"
+      - "/feature/camera"
+      - "/feature/creation"
+      - "/feature/home"
+      - "/feature/results"
+      - "/watchface"
+      - "/wear"
+      - "/wear/common"
+      - "/wear/watchface"
+    schedule:
+      interval: "weekly"
