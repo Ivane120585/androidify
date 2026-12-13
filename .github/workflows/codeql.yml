@@ -34,6 +34,22 @@ jobs:
           languages: java-kotlin
           build-mode: manual
       - name: Build Android project
-        run: ./gradlew assembleDebug -x processDebugGoogleServices
+        run: >-
+          ./gradlew
+          :feature:camera:compileDebugKotlin
+          :feature:creation:compileDebugKotlin
+          :feature:home:compileDebugKotlin
+          :feature:results:compileDebugKotlin
+          :data:compileDebugKotlin
+          :core:network:compileDebugKotlin
+          :core:util:compileDebugKotlin
+          :core:theme:compileDebugKotlin
+          :core:testing:compileDebugKotlin
+          :core:xr:compileDebugKotlin
+          :watchface:compileDebugKotlin
+          :wear:compileDebugKotlin
+          :wear:common:compileDebugKotlin
+          :wear:watchface:compileDebugKotlin
+          -x processDebugGoogleServices
       - name: Perform CodeQL Analysis
         uses: github/codeql-action/analyze@v3
