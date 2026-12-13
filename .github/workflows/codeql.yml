@@ -34,6 +34,6 @@ jobs:
           languages: java-kotlin
           build-mode: manual
       - name: Build Android project
-        run: ./gradlew assembleDebug
+        run: ./gradlew assembleDebug -x processDebugGoogleServices
       - name: Perform CodeQL Analysis
         uses: github/codeql-action/analyze@v3
