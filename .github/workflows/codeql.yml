@@ -49,7 +49,6 @@ jobs:
           :watchface:compileDebugKotlin
           :wear:compileDebugKotlin
           :wear:common:compileDebugKotlin
-          :wear:watchface:compileDebugKotlin
           -x processDebugGoogleServices
       - name: Perform CodeQL Analysis
         uses: github/codeql-action/analyze@v3
